@@ -1,7 +1,7 @@
 url: https://auth.brettspielfreunde.net/realms/boardgame-platform/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 516
-lastUpdated: 2026-12-03T21:59:07.893Z
+responseTime: 398
+lastUpdated: 2026-12-04T10:00:18.680Z
 startTime: 2026-04-13T11:52:52.591Z
 generator: Upptime <https://github.com/upptime/upptime>
